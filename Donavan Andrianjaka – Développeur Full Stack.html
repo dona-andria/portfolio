@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Donavan Andrianjaka – Développeur Full Stack</title>
+<meta name="claude:search" content="Portfolio personnel d’un étudiant en licence d’informatique à Antananarivo, développeur Full Stack (Java, Spring Boot, Angular). On y découvre ses projets académiques, ses compétences, son parcours et ses coordonnées pour un stage de 6 mois. Mise en page sobre bleu nuit et turquoise, claire ou sombre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f9;--surface:#ffffff;--ink:#1c2740;--muted:#55627a;--line:#d6dde6;--accent:#0b7f86;--accent-ink:#ffffff;--sun:#e0952b;--hero:#1c2740;--hero-ink:#f4f7f9;
+--display:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Instrument Sans","Segoe UI",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111826;--surface:#182134;--ink:#e8edf4;--muted:#9aa7bd;--line:#2b3750;--accent:#3cc4c9;--accent-ink:#0f1623;--hero:#0b111d;--hero-ink:#f4f7f9;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111826;--surface:#182134;--ink:#e8edf4;--muted:#9aa7bd;--line:#2b3750;--accent:#3cc4c9;--accent-ink:#0f1623;--hero:#0b111d;--hero-ink:#f4f7f9;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header.top{background:var(--hero);color:var(--hero-ink)}
+nav{display:flex;gap:1.25rem;align-items:center;justify-content:space-between;padding:1rem 0;flex-wrap:wrap}
+nav .links{display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;opacity:.85}
+nav a:hover{opacity:1;text-decoration:underline}
+.mono{font-family:var(--display);font-weight:800;font-size:1.1rem;letter-spacing:.02em}
+#theme{background:none;border:1px solid rgba(244,247,249,.4);color:inherit;border-radius:999px;padding:.35rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+.hero{padding:4rem 0 5rem;display:grid;gap:2rem}
+.hero h1{font:800 clamp(3rem,11vw,7.5rem)/.92 var(--display);letter-spacing:-.03em;margin:0}
+.hero h1 span{display:block}
+.hero h1 .second{color:var(--sun)}
+.role{font:500 clamp(1.15rem,2.6vw,1.6rem)/1.3 var(--display);margin:0}
+.lead{max-width:60ch;opacity:.9;margin:0}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--sun);background:var(--sun);color:#1c2740}
+.btn.alt{background:none;color:var(--hero-ink);border-color:rgba(244,247,249,.5)}
+.btn:hover{filter:brightness(1.08)}
+section{padding:4rem 0;border-bottom:1px solid var(--line)}
+h2{font:800 clamp(1.8rem,4vw,2.5rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 1.75rem}
+.about{display:grid;gap:2rem;grid-template-columns:1fr}
+.about p{margin:0 0 1rem;max-width:62ch}
+.facts{margin:0;padding:0;list-style:none;display:grid;gap:.9rem;align-content:start}
+.facts li{border-left:4px solid var(--accent);padding-left:.9rem}
+.facts b{display:block;font-family:var(--display);font-size:1.05rem}
+.facts small{color:var(--muted);font-size:.95rem}
+.projects{display:grid;gap:1.25rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;display:grid;gap:.6rem}
+.proj.main{border-left:6px solid var(--accent)}
+.proj h3{font:800 1.3rem/1.25 var(--display);margin:0}
+.proj .meta{color:var(--muted);font-size:.95rem;margin:0}
+.proj p{margin:0;max-width:70ch}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 0;padding:0;list-style:none}
+.tags li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.15rem .75rem;font-size:.88rem}
+.skills{display:grid;gap:1.25rem}
+.skill{display:grid;gap:.5rem;padding-bottom:1.25rem;border-bottom:1px dashed var(--line)}
+.skill h3{font:800 1.1rem var(--display);margin:0}
+.skill .tags li{background:var(--surface)}
+.langs{display:grid;gap:.5rem;margin-top:2rem}
+.langs p{margin:0}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:3px solid var(--accent);display:grid;gap:2rem}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 9px);top:.45rem;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.timeline li.now::before{background:var(--sun);border-color:var(--sun)}
+.timeline h3{font:800 1.15rem/1.3 var(--display);margin:0}
+.timeline .when{color:var(--accent);font-weight:600;margin:.15rem 0}
+.timeline p{margin:.2rem 0 0;max-width:68ch}
+.contact{background:var(--hero);color:var(--hero-ink);border:0}
+.contact h2{color:var(--hero-ink)}
+.contact ul{list-style:none;margin:1.25rem 0 0;padding:0;display:grid;gap:.6rem}
+.contact a{color:var(--hero-ink);font-weight:500}
+.contact .lead{opacity:.9}
+footer{background:var(--hero);color:var(--hero-ink);opacity:.8;padding:1.25rem 0 2rem;font-size:.9rem}
+@media (min-width:760px){.about{grid-template-columns:1.6fr 1fr}.projects{grid-template-columns:1fr 1fr}.proj.main{grid-column:1/-1}.skills{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <nav aria-label="Navigation principale">
+   <span class="mono">DA</span>
+   <div class="links">
+    <a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+   </div>
+   <button id="theme" type="button" aria-label="Changer de thème">Thème</button>
+  </nav>
+  <div class="hero">
+   <h1><span>Andrianjaka</span><span class="second">Donavan</span></h1>
+   <p class="role">Développeur Full Stack · Java, Spring Boot, Angular</p>
+   <p class="lead">Étudiant en 3ème année de Licence à Antananarivo, je conçois des applications web complètes, de la base de données à l’interface. Je cherche un stage de 6 mois pour valider ma Licence.</p>
+   <div class="cta">
+    <a class="btn" href="#contact">Me contacter</a>
+    <a class="btn alt" href="https://github.com/dona-andria" target="_blank" rel="noopener">Voir mon GitHub</a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="apropos"><div class="wrap">
+ <h2>À propos</h2>
+ <div class="about">
+  <div>
+   <p>Je me spécialise dans la conception et le développement d’applications web sous Java et Angular. J’aime analyser un besoin, structurer une application selon l’architecture MVC et la livrer de bout en bout.</p>
+   <p>Curieux et capable de m’adapter vite, je souhaite rejoindre une équipe technique à Antananarivo pour travailler sur des projets concrets.</p>
+  </div>
+  <ul class="facts">
+   <li><b>Licence SIO</b><small>ESMIA Innovation, Antanimena</small></li>
+   <li><b>Objectif</b><small>Stage de 6 mois à Antananarivo</small></li>
+   <li><b>Hors écran</b><small>Basketball en compétition, jeux de société de stratégie</small></li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="projets"><div class="wrap">
+ <h2>Projets</h2>
+ <div class="projects">
+  <article class="proj main">
+   <h3>Application de gestion d’élevage porcin</h3>
+   <p class="meta">Projet collaboratif · L3 · en cours</p>
+   <p>Application construite selon l’architecture MVC, avec le Model en React, la View en Laravel et le Controller en Django.</p>
+   <ul class="tags"><li>React</li><li>Laravel</li><li>Django</li><li>MVC</li></ul>
+  </article>
+  <article class="proj">
+   <h3>Tantsaha : gestion de pêche et d’agriculture</h3>
+   <p class="meta">Projet individuel · L2</p>
+   <p>Conception de l’architecture et développement complet d’une application de simulation et de suivi de gestion. Logique serveur en Java (JSP) et interfaces dynamiques.</p>
+   <ul class="tags"><li>Java</li><li>JSP</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+  </article>
+  <article class="proj">
+   <h3>L’informatique au centre de l’éducation</h3>
+   <p class="meta">Projet tutoré, en groupe · L1</p>
+   <p>Analyse des besoins numériques du milieu éducatif et présentation de solutions logicielles adaptées.</p>
+   <ul class="tags"><li>Analyse des besoins</li><li>Travail en équipe</li></ul>
+  </article>
+  <article class="proj main">
+   <h3>BlueOcean : plateforme numérique pour la pêche artisanale à Madagascar</h3>
+   <p class="meta">Projet transversal · thème « Imaginer le Numérique Malagasy de 2035 »</p>
+   <p>Deux applications partagent un même back-end MVC (Model, DAO, Service, Controller) : une application web Java EE et une application de bureau JavaFX. J’ai codé moi-même les structures de données (graphe par liste d’adjacence, MinHeap, table de hachage GPS) et deux familles d’algorithmes : Dijkstra pour le routage maritime et la programmation dynamique (sac à dos) pour planifier les sorties de pêche.</p>
+   <p>Livrables : diagrammes UML, documentation JUnit, rapport technique d’environ 50 pages, dossier algorithmique et présentation de 15 diapositives.</p>
+   <ul class="tags"><li>Java 17</li><li>Jakarta EE</li><li>JavaFX 21</li><li>MySQL</li><li>Tomcat</li><li>Leaflet.js</li><li>API OpenWeatherMap</li><li>Maven</li></ul>
+  </article>
+  <article class="proj">
+   <h3>GestionLivraison : suivi des livraisons</h3>
+   <p class="meta">Projet académique · Jakarta EE puis Spring Boot</p>
+   <p>Système complet avec schéma de base de données, DAO, services et vues séparées par rôle (administrateur, client, livreur, dispatcher). Refonte en Spring Boot avec une API REST et une interface Thymeleaf distinctes.</p>
+   <ul class="tags"><li>JSP / Servlets</li><li>Spring Boot</li><li>Thymeleaf</li><li>API REST</li><li>MySQL</li></ul>
+  </article>
+  <article class="proj">
+   <h3>Parking Pro : gestion de parking</h3>
+   <p class="meta">Projet académique · Servlet/JSP puis Spring Boot</p>
+   <p>Application de gestion avec trois rôles (administrateur, agent, client), reprise en Spring Boot avec une API et une interface Thymeleaf séparées, sur le même modèle que GestionLivraison.</p>
+   <ul class="tags"><li>Servlet / JSP</li><li>Spring Boot</li><li>Thymeleaf</li><li>MySQL</li></ul>
+  </article>
+  <article class="proj">
+   <h3>GestionTournois : tournois sportifs</h3>
+   <p class="meta">Projet académique · Jakarta EE</p>
+   <p>Gestion de tournois avec génération automatique des matchs, en championnat (tous contre tous) ou en élimination directe.</p>
+   <ul class="tags"><li>JSP / Servlets</li><li>Tomcat</li><li>MySQL</li><li>Maven</li></ul>
+  </article>
+  <article class="proj">
+   <h3>Police et Voleur : jeu malagasy en réseau</h3>
+   <p class="meta">Projet personnel · Python</p>
+   <p>Version numérique d’un jeu de plateau malagasy sur un plateau circulaire à 21 intersections, jouable à plusieurs en réseau local. L’ordinateur joue la police grâce à l’algorithme minimax.</p>
+   <ul class="tags"><li>Python</li><li>Pygame</li><li>Sockets TCP</li><li>Minimax</li></ul>
+  </article>
+ </div>
+</div></section>
+
+<section id="competences"><div class="wrap">
+ <h2>Compétences</h2>
+ <div class="skills">
+  <div class="skill"><h3>Back-end</h3><ul class="tags"><li>Java (J2EE, JSP)</li><li>Spring Boot</li><li>Spring Security</li><li>Python</li></ul></div>
+  <div class="skill"><h3>Front-end</h3><ul class="tags"><li>Angular</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></div>
+  <div class="skill"><h3>Bases de données</h3><ul class="tags"><li>MySQL</li><li>Modélisation relationnelle</li></ul></div>
+  <div class="skill"><h3>Outils et méthodes</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>ClickUp</li><li>Architecture MVC</li><li>Pack Office</li></ul></div>
+ </div>
+ <div class="langs">
+  <h3 style="font:800 1.1rem var(--display);margin:0">Langues</h3>
+  <p>Malagasy : langue maternelle · Français : niveau professionnel · Anglais : niveau technique, intermédiaire</p>
+ </div>
+</div></section>
+
+<section id="parcours"><div class="wrap">
+ <h2>Parcours</h2>
+ <ol class="timeline">
+  <li class="now"><h3>3ème année de Licence, Services Informatiques aux Organisations</h3><p class="when">2026 – présent · ESMIA Innovation</p><p>Frameworks (Java Spring Boot, Python), initiation au Data Engineering, introduction à l’Intelligence Artificielle.</p></li>
+  <li><h3>2ème année de Licence, Services Informatiques aux Organisations</h3><p class="when">2025 – 2026 · ESMIA Innovation</p><p>Développement Web (Java J2EE / JSP), programmation orientée objet, bases de données relationnelles.</p></li>
+  <li><h3>Première année de Licence, Services Informatiques aux Organisations</h3><p class="when">2024 – 2025 · ESMIA Innovation</p><p>Algorithmique, fondamentaux de l’informatique, management des organisations.</p></li>
+ </ol>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+ <h2>Contact</h2>
+ <p class="lead">Un stage, un projet, une question : écrivez-moi ou appelez-moi.</p>
+ <ul>
+  <li>Courriel : <a href="mailto:donavan.andrian@gmail.com">donavan.andrian@gmail.com</a></li>
+  <li>Téléphone : <a href="tel:+261381052210">038 10 522 10</a></li>
+  <li>GitHub : <a href="https://github.com/dona-andria" target="_blank" rel="noopener">github.com/dona-andria</a></li>
+  <li>Adresse : VR 6 ter ce Mahazoarivo, Antananarivo</li>
+ </ul>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Donavan Andrianjaka</div></footer>
+
+<script>
+(function(){
+ var root=document.documentElement,btn=document.getElementById('theme');
+ btn.addEventListener('click',function(){
+  var dark=root.getAttribute('data-theme')==='dark'||(root.getAttribute('data-theme')!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+  root.setAttribute('data-theme',dark?'light':'dark');
+ });
+})();
+</script>
+</body>
+</html>
